@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "Nguyen Van A",
+    "ID": 24520001,
+    "Phone": "0123456789",
+    "Course1": 8,
+    "Course2": 7,
+    "Course3": 9,
+    "Average": 8
+  },
+  {
+    "Name": "Tra Trong Tins",
+    "ID": 24521790,
+    "Phone": "0387617824",
+    "Course1": 10,
+    "Course2": 10,
+    "Course3": 10,
+    "Average": 10
+  }
+]

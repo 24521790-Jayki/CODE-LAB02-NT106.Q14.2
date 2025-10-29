@@ -1,0 +1,7 @@
+THỐNG KÊ DOANH THU PHIM
+
+Tên phim | Số vé bán | Số vé tồn | Tỉ lệ bán (%) | Doanh thu | Hạng
+The Batman | 90 | 10 | 90.00% | 9,900,000đ | #1
+Avengers Endgame | 80 | 20 | 80.00% | 9,600,000đ | #2
+Kung Fu Panda 4 | 70 | 30 | 70.00% | 6,300,000đ | #3
+Inside Out 2 | 50 | 50 | 50.00% | 5,000,000đ | #4
